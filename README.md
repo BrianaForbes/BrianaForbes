@@ -2,7 +2,7 @@
 
 # Briana Forbes
 
-**Network engineer · Baltimore, MD**
+**Network Engineer · Baltimore, MD**
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2800&pause=900&color=3DDC97&center=true&vCenter=true&width=780&height=46&lines=Routing+%C2%B7+firewalls+%C2%B7+24%C3%977+operations;Python+and+AI+network+automation;Path+correct+%C2%B7+policy+correct" alt="Routing, firewalls, 24x7 operations, Python and AI automation" />
 
